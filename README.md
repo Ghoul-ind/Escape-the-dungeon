@@ -1,182 +1,106 @@
- Escape the Dungeon
+Escape the Dungeon
 
-<p align="center">
-  <b>A 2D adventure platformer built with Godot Engine.</b>
-  <br>
-  Explore dangerous environments, overcome obstacles, avoid enemies, and find your way out of the dungeon!
-</p><p align="center">
-  <img src="assets/images/game-banner.png" alt="Escape the Dungeon Banner" width="800">
-</p><p align="center">
-  ![Godot](https://img.shields.io/badge/Engine-Godot_4.x-478CBF?logo=godot-engine&logoColor=white)
-  ![Language](https://img.shields.io/badge/Language-GDScript-478CBF)
-  ![Platform](https://img.shields.io/badge/Platform-PC-lightgrey)
-  ![Status](https://img.shields.io/badge/Status-In_Development-orange)
-</p>📖 About The Game
+A 2D adventure platformer developed using Godot Engine and GDScript.
 
-Escape the Dungeon is a 2D platformer game developed using Godot Engine and GDScript.
+About the Project
 
-The main idea is simple: survive the dungeon, navigate through challenging environments, avoid dangerous obstacles, and make your escape.
+Escape the Dungeon is a 2D platformer game created using Godot Engine. The project focuses on building an interactive gaming experience with character movement, animations, enemies, obstacles, and scene transitions.
 
-This project started as a personal game development experiment to explore Godot and understand how real game mechanics work. My Idea
+This project started as a personal game development journey to learn Godot, improve programming skills, and understand how different game mechanics work together.
 
-I wanted to create a simple but engaging 2D platformer where players could experience different challenges while exploring a dungeon.
+Game Features
 
-Instead of making just a basic movement demo, I decided to experiment with multiple mechanics, animations, sound effects, enemies, environmental hazards, and scene transitions.
+- 2D character movement
+- Keyboard and gamepad support
+- Jump mechanics
+- Character animations
+- Enemy interactions
+- Animated environmental hazards
+- Door interactions and scene transitions
+- Walking and jumping sound effects
+- Collision detection
+- Multiple scenes and environments
 
-My goal was to turn a simple idea into a playable game while improving my programming and game development skills.
+Technologies Used
 
- Features
-
--  Character movement and animations.
--  Gamepad/controller support.
--  Jump mechanics.
-- Enemy interactions.
--  Animated lava hazards.
--  Door interactions and scene transitions.
-- Walking and jumping sound effects.
-- Camera effects and visual experiments.
-- Exploration of mobile-friendly controls.
-
- Technologies Used
 Technology| Purpose
-Godot Engine 4.x| Game development
-GDScript| Game programming
-AnimatedSprite2D| Character and environment animations
-CharacterBody2D| Player movement and physics
-Git & GitHub| Version control and project hosting
+Godot Engine 4.x| Game engine
+GDScript| Programming language
+Git| Version control
+GitHub| Project hosting
 
-Screenshots
+Development Challenges
 
-Here are some screenshots from the game.
+During development, I encountered several challenges that helped me improve my programming and problem-solving skills.
 
-<p align="center">
-  <img src="assets/images/gameplay-1.png" width="400" alt="Gameplay Screenshot 1">
-  <img src="assets/images/gameplay-2.png" width="400" alt="Gameplay Screenshot 2">
-</p><p align="center">
-  <img src="assets/images/gameplay-3.png" width="400" alt="Gameplay Screenshot 3">
-</p>Replace these images with actual screenshots of your game.
+1. Player Movement: Understanding how CharacterBody2D works and implementing smooth movement using velocity and physics.
 
-Problems & Challenges I Faced
+2. Controller Integration: Configuring gamepad inputs and ensuring the player responds correctly to joystick movements.
 
-Game development wasn't always easy. While building this project, I encountered several technical challenges:
+3. Animation System: Managing idle, walking, and jumping animations based on player movement and direction.
 
-1. Player Movement Issues
+4. Jump Mechanics: Implementing jumping and gravity while fixing unexpected player movement.
 
-Initially, I struggled with setting up the correct player node and movement script. I learned that using the appropriate physics body, such as "CharacterBody2D", is important for proper character movement.
+5. Collision Detection: Creating interactions between the player, enemies, doors, and environmental hazards.
 
-2. Gamepad Input Problems
+What I Learned
 
-My controller was detected by Godot, but the player wasn't responding correctly. I had to understand joystick inputs and configure the movement controls properly.
+- Understanding Godot's node and scene system.
+- Writing and debugging GDScript.
+- Implementing 2D physics and movement.
+- Working with animations and audio.
+- Handling keyboard and controller inputs.
+- Using collision detection and signals.
+- Managing scenes and game interactions.
+- Solving real development problems.
 
-3. Animation Management
-
-Managing different player animations, including idle, walking, and jumping, was challenging. I learned how to switch animations based on player actions and movement direction.
-
-4. Jump Physics
-
-Implementing jumping without unwanted automatic movement required understanding gravity, velocity, and input handling.
-
-5. Scene Transitions and Interactions
-
-Making doors interact with the player while preventing unwanted movement through them required working with collision detection and scene-changing logic.
-
-📚 What I Learned
-
-Through this project, I improved my understanding of:
-
-- GDScript fundamentals.
-- Godot's node and scene system.
-- 2D character physics.
-- Keyboard and controller input.
-- Animation handling.
-- Collision detection.
-- Signals and scene transitions.
-- Debugging and fixing errors.
-- Organizing a game development project.
-
-🚀 Installation & Setup
-
-Follow these steps to run the project on your computer.
+Installation and Setup
 
 Requirements
 
 - Godot Engine 4.x
-- A computer running Windows, Linux, or macOS.
-- Git (optional).
+- Windows, Linux, or macOS
 
-Method 1: Download ZIP
+Setup Instructions
 
-1. Open this GitHub repository.
-2. Click the green Code button.
-3. Select Download ZIP.
-4. Extract the downloaded folder.
-5. Open Godot Engine.
-6. Click Import.
-7. Select the extracted project folder.
-8. Open "project.godot".
-9. Press F6 to run the current scene or F5 to run the main project.
+1. Download this repository using the GitHub Code → Download ZIP option.
+2. Extract the downloaded ZIP file.
+3. Open Godot Engine.
+4. Select the Import option.
+5. Navigate to the extracted project folder.
+6. Select the "project.godot" file.
+7. Open the project and press F5 to run the game.
 
-Method 2: Clone Using Git
+Controls
 
-Open your terminal and run:
+Action| Input
+Move Left| Left Arrow
+Move Right| Right Arrow
+Jump| Space
+Controller Movement| Gamepad Joystick
+Controller Jump| A Button
 
-git clone YOUR_REPOSITORY_URL
+Future Improvements
 
-Then:
+- Additional dungeon levels.
+- More enemies and obstacles.
+- Improved animations.
+- Better sound design.
+- More interactive environments.
+- Improved user interface.
+- Mobile support and touch controls.
+- Additional gameplay mechanics.
 
-1. Open Godot Engine.
-2. Select Import.
-3. Locate the cloned project folder.
-4. Select "project.godot".
-5. Run the game using F5.
+Developer
 
-🎮 Controls
+Developer: Your GitHub Username
 
-Action| Control
-Move Left| Left Arrow / Controller
-Move Right| Right Arrow / Controller
-Jump| Space / Controller A
+Project: Escape the Dungeon
 
-Controls may change as development continues.
+Engine: Godot Engine
 
-🤖 AI Disclosure
-
-AI tools were used as a learning and development assistant during this project.
-
-They helped with:
-
-- Understanding programming concepts.
-- Debugging errors.
-- Exploring solutions to technical problems.
-- Learning Godot features and GDScript.
-
-However, the project development, experimentation, testing, and implementation were part of my own learning process.
-
-🔮 Future Improvements
-
-Some things I would like to implement in the future:
-
-- More dungeon levels.
-- New enemies and obstacles.
-- Improved player animations.
-- Better sound design and background music.
-- More challenging gameplay mechanics.
-- Improved UI and menus.
-- Mobile controls and optimization.
-- A complete game ending.
-
-👨‍💻 Developer
-
-Created by [Your GitHub Username]
-
-A beginner game developer learning programming, experimenting with game mechanics, and building projects with Godot.
-
-This project represents my journey of learning game development, solving problems, and turning ideas into playable experiences.
+This project represents my journey into game development, where I learn by building, experimenting, making mistakes, and solving problems.
 
 ---
 
-<p align="center">
-  <b>Every great game starts with an idea. This is mine. 🚀</b>
-  <br>
-  ⭐ If you like this project, consider giving it a star!
-</p>
+Thank you for checking out Escape the Dungeon.
