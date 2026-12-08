@@ -3,7 +3,7 @@ Step one - Download the game from itch.io avaliable for mobile,linux,windows
 Step two - Extract the zip folder
 Step three - Open the .exe file
 
-#Idea of the game
+# Idea of the game
 - I thought there are not many dungeon escaping game so i tried to make "Escape the dungeon" making it free so anyone can play and enjoy the game.
 
 # Escape the dungeon
@@ -11,7 +11,7 @@ Step three - Open the .exe file
 - Escape the dungeon is a escape based adventure game wherer a prisioner escapes from the prision
 - There are 4 levels right now and i will make more soon because of my school exams
 - it took me so much time to make the game and i loved it
-#AI Disclosure
+# AI Disclosure
 
 AI tools were used for learning and development the concepts during the creation of this project.
 
