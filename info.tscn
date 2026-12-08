@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://ih40rbif5i2f"]
+
+[ext_resource type="Script" uid="uid://c3cvokrqhjpcw" path="res://info.gd" id="1_fg2qe"]
+[ext_resource type="Texture2D" uid="uid://ufs8oh3qecy1" path="res://Tileset Package/game_info_v1_1_dungeon_wall.png" id="2_tk7c1"]
+
+[sub_resource type="FontVariation" id="FontVariation_tk7c1"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y06mq"]
+bg_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 9
+
+[node name="INFO" type="Node2D" unique_id=1823999146]
+script = ExtResource("1_fg2qe")
+
+[node name="GameInfoV1DungeonWall" type="Sprite2D" parent="." unique_id=2117513705]
+position = Vector2(645.5, 368.49997)
+scale = Vector2(0.47210145, 0.3898936)
+texture = ExtResource("2_tk7c1")
+
+[node name="Button3" type="Button" parent="." unique_id=1849360487]
+offset_left = 1054.0
+offset_top = 639.0
+offset_right = 1271.0
+offset_bottom = 712.0
+theme_override_fonts/font = SubResource("FontVariation_tk7c1")
+theme_override_font_sizes/font_size = 53
+theme_override_styles/normal = SubResource("StyleBoxFlat_y06mq")
+text = "Back
+"
+
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]

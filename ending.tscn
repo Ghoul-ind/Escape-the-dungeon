@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://4jkrpbxtisjb"]
+
+[ext_resource type="Script" uid="uid://bxfo18ka4j83d" path="res://ending.gd" id="1_dmh3q"]
+[ext_resource type="Texture2D" uid="uid://oeib741aj54g" path="res://Tileset Package/Screenshot 2026-10-25 114801.png" id="19_5ou2w"]
+
+[node name="ending" type="Node2D" unique_id=746899656]
+script = ExtResource("1_dmh3q")
+
+[node name="Screenshot20261025114801" type="Sprite2D" parent="." unique_id=1492285478]
+position = Vector2(703, 347)
+scale = Vector2(3.2857144, 3.2578948)
+texture = ExtResource("19_5ou2w")
+
+[node name="Label" type="Label" parent="." unique_id=302961908]
+offset_left = -98.0
+offset_top = 24.0
+offset_right = 1385.0
+offset_bottom = 735.0
+theme_override_font_sizes/font_size = 47
+text = "thanks for playing this game.
+ this is my first game i put so much efforts.
+ for it  there is nothing to do much yet.
+ more updates will come soon. 
+Again thanks for playing
+. you can visit my channel and insta - Code With Ghoul."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1359609897]
+offset_left = 1036.0
+offset_top = 624.0
+offset_right = 1226.0
+offset_bottom = 693.0
+theme_override_font_sizes/font_size = 30
+text = "MAin menu"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
