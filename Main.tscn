@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://bdebplu0y73pt"]
+
+[ext_resource type="Script" uid="uid://ddv1nfew4iaw5" path="res://main_menu.gd" id="1_c2ibq"]
+[ext_resource type="Script" uid="uid://da6ineyo02ynx" path="res://player.gd" id="1_glv2v"]
+[ext_resource type="Texture2D" uid="uid://368bvkt0gi3e" path="res://2d dungeon game/png/Walk (1).png" id="2_20pc6"]
+[ext_resource type="Texture2D" uid="uid://cej6poklb6svg" path="res://2d dungeon game/png/Walk (2).png" id="3_5vvyt"]
+[ext_resource type="Texture2D" uid="uid://d0pbmfihw1vd2" path="res://2d dungeon game/png/Walk (3).png" id="4_c6i3y"]
+[ext_resource type="Texture2D" uid="uid://bujgejn3f1kdx" path="res://2d dungeon game/png/Walk (4).png" id="5_c2ibq"]
+[ext_resource type="Texture2D" uid="uid://dw6jfhkp7b1cd" path="res://2d dungeon game/png/Walk (5).png" id="6_j4qnp"]
+[ext_resource type="Texture2D" uid="uid://becsodd07fgc" path="res://2d dungeon game/png/Walk (6).png" id="7_fpfj3"]
+[ext_resource type="Texture2D" uid="uid://0s6dccsgix7y" path="res://2d dungeon game/png/Walk (7).png" id="8_sc1dx"]
+[ext_resource type="Texture2D" uid="uid://cqjceuyatu1ew" path="res://2d dungeon game/png/Walk (8).png" id="9_kjvhd"]
+[ext_resource type="Texture2D" uid="uid://cyiuqvbdatkpb" path="res://2d dungeon game/png/Walk (9).png" id="10_5tuhn"]
+[ext_resource type="Texture2D" uid="uid://dfgypuuw81fps" path="res://2d dungeon game/png/Walk (10).png" id="11_2gh4u"]
+[ext_resource type="Texture2D" uid="uid://t0kesd1gsrmh" path="res://Screenshot 2026-10-10 184906.png" id="12_5vvyt"]
+[ext_resource type="Texture2D" uid="uid://blvxsooqi0ryg" path="res://2d dungeon game/Screenshot 2026-10-10 185401.png" id="13_c6i3y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r1rum"]
+size = Vector2(1177, 158)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_r1rum"]
+radius = 41.522686
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_igufk"]
+resource_local_to_scene = true
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_20pc6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_5vvyt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_c6i3y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_c2ibq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_j4qnp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_fpfj3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_sc1dx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_kjvhd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_5tuhn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_2gh4u")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 8.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1558486285]
+script = ExtResource("1_c2ibq")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=210735143]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=1474560249]
+position = Vector2(581, 569)
+shape = SubResource("RectangleShape2D_r1rum")
+debug_color = Color(0.77940863, 0.41128165, 0.4123516, 0.41960785)
+
+[node name="Screenshot20261010184906" type="Sprite2D" parent="." unique_id=1037334315]
+position = Vector2(567, 459.99997)
+scale = Vector2(1.2160494, 1.3481011)
+texture = ExtResource("12_5vvyt")
+
+[node name="Screenshot20261010185401" type="Sprite2D" parent="." unique_id=785968467]
+position = Vector2(587, 241)
+scale = Vector2(1.7671232, 1.6712327)
+texture = ExtResource("13_c6i3y")
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=928960310]
+script = ExtResource("1_glv2v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1197397604]
+position = Vector2(411.27344, 269.79688)
+scale = Vector2(1.5390625, 1.3515625)
+shape = SubResource("CircleShape2D_r1rum")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player" unique_id=1694235258]
+position = Vector2(430, 265)
+scale = Vector2(0.21611145, 0.16674499)
+sprite_frames = SubResource("SpriteFrames_igufk")
+animation = &"walk"
+frame = 8

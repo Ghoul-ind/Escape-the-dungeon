@@ -1,0 +1,175 @@
+[gd_scene format=3 uid="uid://ebujf004eu2a"]
+
+[ext_resource type="Script" uid="uid://e5kvv7sg6yae" path="res://icon_2.gd" id="1_x25g5"]
+[ext_resource type="Texture2D" uid="uid://djrrlnof6s51" path="res://addons/godot_super-wakatime/walk_right_1.png" id="2_6sfbg"]
+[ext_resource type="Texture2D" uid="uid://1eoyxcvfih50" path="res://addons/godot_super-wakatime/walk_right_2.png" id="3_p6pyb"]
+[ext_resource type="Texture2D" uid="uid://ckmsqu0yqasww" path="res://addons/godot_super-wakatime/walk_right_3.png" id="4_34ed3"]
+[ext_resource type="Texture2D" uid="uid://boh1njx1h4xjh" path="res://addons/godot_super-wakatime/walk_right_4.png" id="5_uuk7a"]
+[ext_resource type="Texture2D" uid="uid://ddv8it1k8ctgu" path="res://addons/godot_super-wakatime/walk_left_1.png" id="6_djpuv"]
+[ext_resource type="Texture2D" uid="uid://c4x6yimwvck3m" path="res://addons/godot_super-wakatime/walk_left_2.png" id="7_siicc"]
+[ext_resource type="Texture2D" uid="uid://d302knmw3eqnb" path="res://addons/godot_super-wakatime/walk_left_3.png" id="8_rcjx6"]
+[ext_resource type="Texture2D" uid="uid://bbkkd01j4vb08" path="res://addons/godot_super-wakatime/jump_left_1.png" id="9_xav47"]
+[ext_resource type="Texture2D" uid="uid://dynn61d5ldhe8" path="res://addons/godot_super-wakatime/jump_left_2.png" id="10_4x081"]
+[ext_resource type="Texture2D" uid="uid://dirwv27idoaim" path="res://addons/godot_super-wakatime/jump_left_3.png" id="11_l5i5j"]
+[ext_resource type="Texture2D" uid="uid://bpg5p27kbve4w" path="res://addons/godot_super-wakatime/jump_left_4.png" id="12_561id"]
+[ext_resource type="Texture2D" uid="uid://5drfvlr5sdeq" path="res://addons/godot_super-wakatime/jump_right_1.png" id="13_thklm"]
+[ext_resource type="Texture2D" uid="uid://w8b4s1eb5nw2" path="res://addons/godot_super-wakatime/jump_right_2.png" id="14_eg5l1"]
+[ext_resource type="Texture2D" uid="uid://dorfyuxjuyton" path="res://addons/godot_super-wakatime/jump_right_3.png" id="15_adfi5"]
+[ext_resource type="Texture2D" uid="uid://crdylos2ximvk" path="res://addons/godot_super-wakatime/jump_right_4.png" id="16_mkdtd"]
+[ext_resource type="AudioStream" uid="uid://cg5vxi67mwhrw" path="res://Tileset Package/462958__bastianhallo__cartoon-jump.wav" id="17_5vovj"]
+[ext_resource type="Texture2D" uid="uid://vaoxo8h5xevj" path="res://run_left_1.png" id="17_xav47"]
+[ext_resource type="Texture2D" uid="uid://bj05vvnvsnjxl" path="res://run_left_2.png" id="18_4x081"]
+[ext_resource type="AudioStream" uid="uid://cg0xojonbvyny" path="res://Tileset Package/648338__rimmer__walking-gravel.wav" id="18_msp6r"]
+[ext_resource type="Texture2D" uid="uid://cw3i8gaagjtgt" path="res://run_left_3.png" id="19_l5i5j"]
+[ext_resource type="Texture2D" uid="uid://bmvgdnfrb7yp3" path="res://run_left_4.png" id="20_561id"]
+[ext_resource type="Texture2D" uid="uid://dudg0b2fts1v1" path="res://run_right_1.png" id="21_thklm"]
+[ext_resource type="Texture2D" uid="uid://dmup6pfeh3gsa" path="res://run_right_2.png" id="22_eg5l1"]
+[ext_resource type="Texture2D" uid="uid://bxy6csyef4p8y" path="res://run_right_3.png" id="23_adfi5"]
+[ext_resource type="Texture2D" uid="uid://ciau7brytgyo1" path="res://run_right_4.png" id="24_mkdtd"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ebq3w"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_6sfbg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_p6pyb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_34ed3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_uuk7a")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_djpuv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_siicc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_rcjx6")
+}],
+"loop": 1,
+"name": &"default2",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_siicc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_p6pyb")
+}],
+"loop": 1,
+"name": &"defualt stop",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_xav47")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_4x081")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_l5i5j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_561id")
+}],
+"loop": 1,
+"name": &"jump_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_thklm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_eg5l1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_adfi5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_mkdtd")
+}],
+"loop": 1,
+"name": &"jump_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_xav47")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_4x081")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_l5i5j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_561id")
+}],
+"loop": 1,
+"name": &"run_left",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("21_thklm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_eg5l1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_adfi5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_mkdtd")
+}],
+"loop": 1,
+"name": &"run_right",
+"speed": 8.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_4sv7t"]
+radius = 19.631905
+height = 65.37329
+
+[node name="4scene" type="Node2D" unique_id=922005155]
+
+[node name="player" type="CharacterBody2D" parent="." unique_id=972987432 groups=["player"]]
+position = Vector2(915.99994, 355)
+scale = Vector2(1.2874833, 1.0401791)
+script = ExtResource("1_x25g5")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="player" unique_id=161955501]
+z_index = 1
+position = Vector2(-677.7358, 99.02139)
+scale = Vector2(0.52702624, 0.55597)
+sprite_frames = SubResource("SpriteFrames_ebq3w")
+animation = &"default2"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player" unique_id=1894946612]
+position = Vector2(-676.95917, 101.905495)
+scale = Vector2(1.0000001, 1.0000005)
+shape = SubResource("CapsuleShape2D_4sv7t")
+
+[node name="JumpSound" type="AudioStreamPlayer2D" parent="player" unique_id=543767242]
+position = Vector2(-4.3290668, 4.8068647)
+stream = ExtResource("17_5vovj")
+volume_db = 13.0
+
+[node name="WalkSound" type="AudioStreamPlayer2D" parent="player" unique_id=860973153]
+position = Vector2(-4.3290668, 4.8068647)
+stream = ExtResource("18_msp6r")
+volume_db = 20.0
+autoplay = true

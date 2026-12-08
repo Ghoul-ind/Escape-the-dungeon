@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dentrqbmjkfkv"
-path="res://.godot/imported/walk_right_1.png-bb8f6f51b858d70c12dfef6cce78459a.ctex"
+uid="uid://d0lcleum3eh32"
+path="res://.godot/imported/walk_right_1.png-ab41aac140f5a5860f6b5fdc31c78d38.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://walk_right_1.png"
-dest_files=["res://.godot/imported/walk_right_1.png-bb8f6f51b858d70c12dfef6cce78459a.ctex"]
+source_file="res://addons/walk_right_1.png"
+dest_files=["res://.godot/imported/walk_right_1.png-ab41aac140f5a5860f6b5fdc31c78d38.ctex"]
 
 [params]
 

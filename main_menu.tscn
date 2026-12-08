@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://dobud4ver54ou"]
+
+[ext_resource type="Script" uid="uid://ddv1nfew4iaw5" path="res://main_menu.gd" id="1_06t4h"]
+
+[node name="MainMenu" type="Node2D" unique_id=130131424]
+script = ExtResource("1_06t4h")
+
+[node name="Label" type="Label" parent="." unique_id=1100211768]
+offset_left = 470.0
+offset_top = 129.0
+offset_right = 626.0
+offset_bottom = 152.0
+text = "Escape the dungeon"
+
+[node name="PLay" type="Button" parent="Label" unique_id=703172709]
+layout_mode = 0
+offset_left = -7.0
+offset_top = 58.0
+offset_right = 172.0
+offset_bottom = 123.0
+text = "Play"
+
+[node name="quit" type="Button" parent="Label" unique_id=212013223]
+layout_mode = 0
+offset_left = -19.0
+offset_top = 143.0
+offset_right = 194.0
+offset_bottom = 203.0
+text = "quit
+"
+
+[connection signal="pressed" from="Label/PLay" to="." method="_on_p_lay_pressed"]
