@@ -1,7 +1,48 @@
-# Instructions
-Step one - Download the game from itch.io avaliable for mobile,linux,windows
-Step two - Extract the zip folder
-Step three - Open the .exe file
+# Setup Instructions
+
+- Follow these steps to download, open, and modify the project.
+
+1. Requirements
+
+- A Windows, Linux, or macOS computer.
+
+- Godot Engine installed.
+
+- Git (optional).
+
+2. Download the Project
+
+- Open the Escape the Dungeon GitHub Repository.
+
+- Click the green Code button.
+
+- Select Download ZIP.
+
+- Extract the downloaded ZIP file to your computer.
+
+3. Open the Project in Godot
+
+- Launch Godot Engine.
+
+- Click Import.
+
+- Navigate to the extracted project folder.
+
+- Select the project.godot file.
+
+- Click Import & Edit.
+
+- Wait for Godot to load the project.
+
+4. Run the Game
+
+- Once the project opens, press F6 to run the current scene or F5 to run the main project.
+
+- The game will launch in a separate window.
+
+5. Modifying the Project
+
+- You can modify the game using the Godot editor.
 
 # Idea of the game
 - I thought there are not many dungeon escaping game so i tried to make "Escape the dungeon" making it free so anyone can play and enjoy the game.
