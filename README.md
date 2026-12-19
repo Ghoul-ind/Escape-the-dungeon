@@ -1,6 +1,6 @@
 # Setup Instructions
 
-- Follow these steps to download, open, and modify the project.
+- Follow these steps to download open or edit these project
 
 1. Requirements
 
@@ -8,7 +8,6 @@
 
 - Godot Engine installed.
 
-- Git (optional).
 
 2. Download the Project
 
@@ -20,7 +19,12 @@
 
 - Extract the downloaded ZIP file to your computer.
 
-3. Open the Project in Godot
+- or
+
+- download from itch.io [Escape the dungeon link](https://ghoul-dev.itch.io/escape-the-dungeon)
+  - click on the .exe file to open
+
+3. Open the Project in Godot (Optional if u downloaded from itch.io)
 
 - Launch Godot Engine.
 
@@ -40,6 +44,10 @@
 
 - The game will launch in a separate window.
 
+- or
+
+- Open the .exe file if u downloaded from itch.io
+
 5. Modifying the Project
 
 - You can modify the game using the Godot editor.
@@ -54,15 +62,15 @@
 - it took me so much time to make the game and i loved it
 # AI Disclosure
 
-AI tools were used for learning and development the concepts during the creation of this project.
+I used chatgpt and claude for learning and development the concepts during the creation of this project.
 
 They helped with:
 - Understanding programming concepts.
 - Helping explore more concepts code.
 
-The game development, project implementation, testing, and final decisions were handled by me.
+The game development of the game was done by me
 
-I take responsibility for the final project and its contents.
+I take responsibility for the final project and the game.
 <img width="1917" height="1078" alt="Screenshot 2026-10-25 182457" src="https://github.com/user-attachments/assets/307e28ee-b393-4bae-b609-c41385e66597" />
 
 
